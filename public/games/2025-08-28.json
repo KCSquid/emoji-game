@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "words": [
+      "PINE",
+      {
+        "answer": "APPLE",
+        "emoji": "🍎"
+      },
+      {
+        "answer": "JUICE",
+        "emoji": "🧃"
+      }
+    ],
+    "hint": "Sweet ingredient in cocktails"
+  },
+  {
+    "id": 2,
+    "words": [
+      "\"THE",
+      {
+        "answer": "NIGHT",
+        "emoji": "🌃🌕"
+      },
+      "IS",
+      {
+        "answer": "YOUNG",
+        "emoji": "👶🌱🐣"
+      },
+      "!\""
+    ],
+    "hint": "\"It's too early to sleep\""
+  },
+  {
+    "id": 3,
+    "words": [
+      {
+        "answer": "PEDAL",
+        "emoji": "🚴"
+      },
+      "TO THE",
+      {
+        "answer": "METAL",
+        "emoji": "🤘😤🎸"
+      }
+    ],
+    "hint": "Accelerating hard and not letting up on the gas"
+  }
+]

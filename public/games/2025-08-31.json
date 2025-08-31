@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "words": [
+      "BORN",
+      "WITH",
+      "A",
+      {
+        "answer": "SILVER",
+        "emoji": "✨🥈"
+      },
+      "SPOON",
+      "IN",
+      "HIS",
+      {
+        "answer": "MOUTH",
+        "emoji": "👄👶"
+      }
+    ],
+    "hint": "Born into a very wealthy family"
+  },
+  {
+    "id": 2,
+    "words": [
+      "THE",
+      {
+        "answer": "ELEPHANT",
+        "emoji": "☁️🦣"
+      },
+      "IN",
+      "THE",
+      {
+        "answer": "ROOM",
+        "emoji": "🛋️🚪"
+      }
+    ],
+    "hint": "An obvious problem or controversial issue that no one wants to discuss"
+  },
+  {
+    "id": 3,
+    "words": [
+      "A",
+      {
+        "answer": "DIME",
+        "emoji": "💸🤏🩶"
+      },
+      "A",
+      {
+        "answer": "DOZEN",
+        "emoji": "🥚🥚🥚"
+      }
+    ],
+    "hint": "Something that is very common and therefore has little value"
+  }
+]

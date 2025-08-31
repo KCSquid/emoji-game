@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "words": [
+      "KILL",
+      "TWO",
+      {
+        "answer": "BIRDS",
+        "emoji": "🐦🎯"
+      },
+      "WITH",
+      "ONE",
+      {
+        "answer": "STONE",
+        "emoji": "🪨💥"
+      }
+    ],
+    "hint": "To achieve two things at once with a single action"
+  },
+  {
+    "id": 2,
+    "words": [
+      {
+        "answer": "JUMP",
+        "emoji": "🤸‍♂️🪂"
+      },
+      "ON",
+      "THE",
+      {
+        "answer": "BANDWAGON",
+        "emoji": "🥁🎶🚗"
+      }
+    ],
+    "hint": "To join an activity or movement that has become popular"
+  },
+  {
+    "id": 3,
+    "words": [
+      {
+        "answer": "BITE",
+        "emoji": "😬🦷"
+      },
+      "THE",
+      {
+        "answer": "BULLET",
+        "emoji": "🔫🛡️"
+      }
+    ],
+    "hint": "To face a difficult or unpleasant situation with courage"
+  }
+]

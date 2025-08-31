@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "words": [
+      {
+        "answer": "HAVE",
+        "emoji": "🙋🤲👜"
+      },
+      "YOUR",
+      "CAKE",
+      "AND",
+      {
+        "answer": "EAT",
+        "emoji": "😋"
+      },
+      "IT",
+      "TOO"
+    ],
+    "hint": "To have the benefits of two things at once, even when they are contradictory"
+  },
+  {
+    "id": 2,
+    "words": [
+      "A",
+      {
+        "answer": "PENNY",
+        "emoji": "💰🤏"
+      },
+      "FOR",
+      "YOUR",
+      {
+        "answer": "THOUGHTS",
+        "emoji": "🤔💭🧠"
+      }
+    ],
+    "hint": "A way of asking what someone is thinking about"
+  },
+  {
+    "id": 3,
+    "words": [
+      {
+        "answer": "THROW",
+        "emoji": "🤸👋🏀"
+      },
+      "IN",
+      "THE",
+      {
+        "answer": "TOWEL",
+        "emoji": "🧖🏳️"
+      }
+    ],
+    "hint": "To give up; to admit defeat"
+  }
+]
